@@ -25,7 +25,7 @@ jobs:
       # Version scheme: release-please or timestamp
       version: timestamp
       # The .NET SDK
-      dotnet-version: 11.0.100
+      dotnet-version: 11.0.101
       # Jobs the tests are split into for every runtime
       shards: 2
       # Projects packed and pushed to nuget.org, separated by spaces
